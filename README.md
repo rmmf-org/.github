@@ -16,27 +16,31 @@ It is for anyone maintaining the Foundation's GitHub organization. The Foundatio
 ## Features
 
 - Organization profile: the Foundation's mission, flagship initiatives, how the work fits together, and contact addresses.
-- Default issue forms (Bug, Feature, Task, Epic, Initiative); each form sets the matching organization issue type (Initiative > Epic > Feature / Task / Bug).
-- Issue chooser links (`config.yml`) to the website and the contact page, which is also where security issues should be reported privately rather than in a public issue.
-- Default pull request template: summary, linked issue (`Closes #`), type of change, screenshots, test plan and a checklist (project board, tests, docs, no secrets, accessibility).
+- Default issue templates, each setting an organization issue type (Initiative > Epic > Feature / Task / Bug):
+  - **Bug** and **Work item** (type Task): Markdown templates that open with a "Status at a glance" table, then a plain-English summary, why it matters, what "done" looks like, the plan, risks and technical details last.
+  - **Decision needed** (type Task): one question for a person, with the options and their cost, a recommendation, a deadline and a default.
+  - **Feature request**, **Epic** and **Initiative**: issue forms (YAML). Feature requests get the `needs-triage` label.
+- Issue chooser links (`config.yml`) to the website and the contact page, which is also where security issues should be reported privately rather than in a public issue. Blank issues are allowed.
+- Default pull request template: an "In plain English" summary first, then what changes, why (`Closes #`), before and after, how it was checked (with pass, fail and skipped counts), risk and how to undo it, what the reviewer should look at, release notes, and technical details last.
 
 ## Tech stack
 
-Markdown and GitHub issue-form YAML only. No code, build or runtime.
+Markdown, Markdown issue templates and GitHub issue-form YAML only. No code, build or runtime.
 
 ## Repository structure
 
 ```
-profile/README.md                   the organization profile shown on github.com/rmmf-org
-.github/ISSUE_TEMPLATE/bug.yml      Bug form (type Bug)
-.github/ISSUE_TEMPLATE/feature.yml  Feature form (type Feature)
-.github/ISSUE_TEMPLATE/task.yml     Task form (type Task)
-.github/ISSUE_TEMPLATE/epic.yml     Epic form (type Epic)
-.github/ISSUE_TEMPLATE/initiative.yml  Initiative form (type Initiative)
-.github/ISSUE_TEMPLATE/config.yml   blank issues allowed; contact links
-.github/pull_request_template.md    default pull request template
-SECURITY.md                         organization security policy (the default for every repository)
-README.md                           this file
+profile/README.md                           the organization profile shown on github.com/rmmf-org
+.github/ISSUE_TEMPLATE/bug.md               Bug template (type Bug)
+.github/ISSUE_TEMPLATE/work-item.md         Work item template (type Task)
+.github/ISSUE_TEMPLATE/decision-needed.md   Decision needed template (type Task)
+.github/ISSUE_TEMPLATE/feature.yml          Feature request form (type Feature)
+.github/ISSUE_TEMPLATE/epic.yml             Epic form (type Epic)
+.github/ISSUE_TEMPLATE/initiative.yml       Initiative form (type Initiative)
+.github/ISSUE_TEMPLATE/config.yml           blank issues allowed; contact links
+.github/pull_request_template.md            default pull request template
+SECURITY.md                                 organization security policy (the default for every repository)
+README.md                                   this file
 ```
 
 ## Getting started
@@ -49,26 +53,29 @@ cd .github
 # edit profile/README.md or a file under .github/, then open a pull request
 ```
 
-There is nothing to install, build or test. Preview Markdown in a pull request; to try an issue form, open "New issue" in any rmmf-org repository that has no forms of its own after the change is merged. No environment variables or secrets.
+There is nothing to install, build or test, and no CI workflow. Preview Markdown in a pull request; to try an issue template, open "New issue" in any rmmf-org repository that has no forms of its own after the change is merged. No environment variables or secrets.
 
 ## Deployment
 
-Changes take effect as soon as they reach the default branch `main`: the profile on https://github.com/rmmf-org updates immediately, and the default forms and template apply to every repository without its own. This repository must stay **public** for GitHub to show the profile README. A repository with its own `.github/ISSUE_TEMPLATE/` (for example `roubenmalianmemorial-org`, once its forms land) uses those instead of these defaults.
+Changes take effect as soon as they reach the default branch `main`: the profile on https://github.com/rmmf-org updates immediately, and the default forms and template apply to every repository without its own. This repository must stay **public** for GitHub to show the profile README. A repository with its own `.github/ISSUE_TEMPLATE/` folder or pull request template uses those instead of these defaults.
 
 ## Project management
 
 Organization-wide work is tracked on the Rouben Malian Memorial Foundation · Foundation Website project (visible to organization members).
 
 - **Hierarchy:** Initiative > Epic > Feature / Task / Bug, using organization issue types and sub-issues. The Initiative and Epic this repository's work sits under are tracked in a private repository; members can find them in the organization's members-only profile.
-- **Issue forms:** the Bug, Feature, Task, Epic and Initiative forms in this repository.
-- **Labels:** `documentation`, `security`, `area:profile`, `area:templates`, plus the estate set (`blocked`, `needs-triage`, `help wanted`, …).
+- **Issue templates:** Bug, Work item, Decision needed, Feature request, Epic and Initiative, in this repository.
+- **Labels:** `documentation`, `security`, `area:profile`, `area:templates`, plus the shared set (`blocked`, `needs-triage`, `needs-info`, `help wanted`, …).
 - **Board fields:** Status (Backlog → Ready → In progress → In review → Done), Priority (P0–P3), Size (XS–XL), Iteration (two weeks), Start/Target date, Platform, Area.
 - **Pull requests** say `Closes #n` (or `Closes rmmf-org/<repo>#n` across repos) so the issue closes on merge.
 
 ## Related repositories
 
+The organization profile ([profile/README.md](profile/README.md)) lists every product and its repositories. The ones closest to this repository:
+
 - [rmmf-org/roubenmalianmemorial-org](https://github.com/rmmf-org/roubenmalianmemorial-org) — the Foundation's website (www and volunteer.roubenmalianmemorial.org) on Cloudflare Workers.
 - [rmmf-org/roubenmalianmemorial-apex-redirect](https://github.com/rmmf-org/roubenmalianmemorial-apex-redirect) — Worker that redirects the bare roubenmalianmemorial.org domain to www.
+- `rmmf-org/.github-private` (private): the members-only organization profile.
 
 ## Security
 

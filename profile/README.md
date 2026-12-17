@@ -59,12 +59,13 @@ The Foundation's initiatives are built and run in this organization. Most reposi
 | Product | What it is | Live | Repositories |
 |---|---|---|---|
 | Foundation website | The Foundation's website, with the contact form and journal | [roubenmalianmemorial.org](https://www.roubenmalianmemorial.org) | `roubenmalianmemorial-org`, `roubenmalianmemorial-apex-redirect` |
-| Admit Path | Evidence-based educational guidance from age eleven to eighty and beyond | [admitpath.org](https://www.admitpath.org) | `admitpath-org` (site and API), `admitpath-app` (iPhone, iPad, Apple TV) |
+| Admit Path | Evidence-based educational guidance from age eleven to eighty and beyond | [admitpath.org](https://www.admitpath.org) · [App Store](https://apps.apple.com/us/app/admit-path-every-next-step/id6823723187) · [Google Play](https://play.google.com/store/apps/details?id=com.rmmf.admitpath) | `admitpath-org` (site and API), `admitpath-app` (iPhone, iPad, Apple TV, Android) |
 | R.G. Menzies Scholarship to Harvard Alumni Group | The Alumni Group's digital home and Scholar Network | [rgmenziesharvard.org](https://www.rgmenziesharvard.org) | `rgmenziesharvard-org` |
-| Golden Hint | Where charities trade skills hour for hour, with a guide to starting a US nonprofit | [goldenhint.org](https://goldenhint.org) | `goldenhint-com` (site, API, MCP server), `goldenhint-app` (iPhone, iPad, Apple Watch, Android) |
-| Charlie | A story game about a mini Australian Shepherd on Park Avenue | [charlie.roubenmalianmemorial.org](https://charlie.roubenmalianmemorial.org) | `charlie` |
-| Bonluma | A free, offline, inclusive match-3 game in English, Eastern Armenian and Persian | [bonluma.roubenmalianmemorial.org](https://bonluma.roubenmalianmemorial.org) · [App Store](https://apps.apple.com/us/app/bonluma/id6826271207) | `bonluma-app` |
-| Pawprint: Robot Dog Diary | A companionship app for families with a Sony aibo robot dog: storybook pages, games, meetups and a Care Circle for relatives | [App Store](https://apps.apple.com/us/app/pawprint-robot-dog-diary/id6824750019) | `aibo-app` |
+| Golden Hint | Where charities trade skills hour for hour, with a guide to starting a US nonprofit | [goldenhint.org](https://goldenhint.org) · [App Store](https://apps.apple.com/us/app/golden-hint/id6824142139) | `goldenhint-com` (site, API, MCP server), `goldenhint-app` (iPhone, iPad, Apple Watch, Android) |
+| Charlie: Save the Puppy | A free story game about a mini Australian Shepherd on Park Avenue | [gdaycharlie.com](https://gdaycharlie.com) · [App Store](https://apps.apple.com/us/app/charlie-save-the-puppy/id6822965852) | `charlie` (web game, and apps for iPhone, iPad, Mac and Apple TV) |
+| Bonluma | A free, offline, inclusive match-3 game in English, Eastern Armenian and Persian | [bonluma.roubenmalianmemorial.org](https://bonluma.roubenmalianmemorial.org) · [App Store](https://apps.apple.com/us/app/bonluma/id6826271207) · [Google Play](https://play.google.com/store/apps/details?id=org.roubenmalianmemorial.bonluma) | `bonluma-app` (iPhone, iPad, Mac, Apple TV, Android) |
+| Pawprint: Robot Dog Diary | A companionship app for families with a Sony aibo robot dog: storybook pages, games, meetups and a Care Circle for relatives | [App Store](https://apps.apple.com/us/app/pawprint-robot-dog-diary/id6824750019) | `aibo-app` (backend, website, iPhone, iPad, Apple Watch, Mac, Android) |
+| AAM Member | A membership card app made for the American Alliance of Museums, with a museum finder | In testing; not in the App Store yet | `AAMMembership` (iPhone app and its API) |
 
 ## How we work
 
