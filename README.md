@@ -20,7 +20,7 @@ It is for anyone maintaining the Foundation's GitHub organization. The Foundatio
   - **Bug** and **Work item** (type Task): Markdown templates that open with a "Status at a glance" table, then a plain-English summary, why it matters, what "done" looks like, the plan, risks and technical details last.
   - **Decision needed** (type Task): one question for a person, with the options and their cost, a recommendation, a deadline and a default.
   - **Feature request**, **Epic** and **Initiative**: issue forms (YAML).
-- Issue chooser links (`config.yml`) to the website and the contact page, which is also where security issues should be reported privately rather than in a public issue. Blank issues are turned off: start from a template, and use **Work item** for anything that fits nowhere else. GitHub still shows people with write access a "Blank issue" option, labeled "Maintainers only".
+- Issue chooser links (`config.yml`) to the security policy (how to report a security issue privately rather than in a public issue), the website and the contact page. Blank issues are turned off: start from a template, and use **Work item** for anything that fits nowhere else. GitHub still shows people with write access a "Blank issue" option, labeled "Maintainers only".
 - Default pull request template: an "In plain English" summary first, then what changes, why (`Closes #`), before and after, how it was checked (with pass, fail and skipped counts), risk and how to undo it, what the reviewer should look at, release notes, and technical details last.
 
 ## Tech stack
@@ -81,7 +81,7 @@ The organization profile ([profile/README.md](profile/README.md)) lists every pr
 
 ## Security
 
-Please do not report a vulnerability in a public issue. Use the [contact page](https://www.roubenmalianmemorial.org/contact) or email **support@roubenmalianmemorial.org**. The organization security policy, which applies to every repository here, is [SECURITY.md](SECURITY.md): supported versions, how to report, the 5-business-day response target and safe harbor.
+Please do not report a vulnerability in a public issue. Email **support@roubenmalianmemorial.org** with "Security" in the subject line, or use the [contact page](https://www.roubenmalianmemorial.org/contact). The organization security policy, which applies to every repository here, is [SECURITY.md](SECURITY.md): supported versions, how to report, the 5-business-day response target and safe harbor.
 
 ## License / ownership
 
