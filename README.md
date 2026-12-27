@@ -84,3 +84,18 @@ Please do not report a vulnerability in a public issue. Use the [contact page](h
 ## License / ownership
 
 Proprietary — © Rouben Malian Memorial Foundation Inc. All rights reserved.
+
+<!-- factory:current-work -->
+
+## Current work
+
+What Moraph Factory's agents are working on in this repository, refreshed automatically (2026-12-27). Each issue holds the detail.
+
+Project board: [Portfolio · Rouben Malian Memorial Foundation](https://github.com/orgs/rmmf-org/projects/8)
+
+**In progress**
+
+- [Check every pull request's issue forms and templates before they reach main](https://github.com/rmmf-org/.github/issues/21) (in progress)
+- [Profile: add Tessaro to the products the Foundation builds](https://github.com/rmmf-org/.github/issues/22) (in progress)
+
+<!-- /factory:current-work -->
