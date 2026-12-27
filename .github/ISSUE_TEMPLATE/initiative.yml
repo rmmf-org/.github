@@ -6,7 +6,18 @@ body:
   - type: markdown
     attributes:
       value: |
+        **Do not report a security weakness here:** email support@roubenmalianmemorial.org, in private. Never paste passwords, keys, tokens or anyone's personal details.
+  - type: markdown
+    attributes:
+      value: |
         An Initiative is a portfolio-level outcome. Break it down into **Epics** and add them as sub-issues.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Two to four sentences a business reader understands cold. No technical terms.
+    validations:
+      required: true
   - type: textarea
     id: outcome
     attributes:
