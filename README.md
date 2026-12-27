@@ -20,7 +20,7 @@ It is for anyone maintaining the Foundation's GitHub organization. The Foundatio
   - **Bug** and **Work item** (type Task): Markdown templates that open with a "Status at a glance" table, then a plain-English summary, why it matters, what "done" looks like, the plan, risks and technical details last.
   - **Decision needed** (type Task): one question for a person, with the options and their cost, a recommendation, a deadline and a default.
   - **Feature request**, **Epic** and **Initiative**: issue forms (YAML).
-- Issue chooser links (`config.yml`) to the website and the contact page, which is also where security issues should be reported privately rather than in a public issue. Blank issues are allowed.
+- Issue chooser links (`config.yml`) to the website and the contact page, which is also where security issues should be reported privately rather than in a public issue. Blank issues are turned off: start from a template, and use **Work item** for anything that fits nowhere else. GitHub still shows people with write access a "Blank issue" option, labeled "Maintainers only".
 - Default pull request template: an "In plain English" summary first, then what changes, why (`Closes #`), before and after, how it was checked (with pass, fail and skipped counts), risk and how to undo it, what the reviewer should look at, release notes, and technical details last.
 
 ## Tech stack
@@ -37,7 +37,7 @@ profile/README.md                           the organization profile shown on gi
 .github/ISSUE_TEMPLATE/feature.yml          Feature request form (type Feature)
 .github/ISSUE_TEMPLATE/epic.yml             Epic form (type Epic)
 .github/ISSUE_TEMPLATE/initiative.yml       Initiative form (type Initiative)
-.github/ISSUE_TEMPLATE/config.yml           blank issues allowed; contact links
+.github/ISSUE_TEMPLATE/config.yml           blank issues off; contact links
 .github/pull_request_template.md            default pull request template
 .github/workflows/check.yml                 checks the issue forms and templates on every pull request and on main
 scripts/check_issue_templates.py            the check itself; test_check_issue_templates.py proves it catches mistakes
