@@ -16,16 +16,16 @@ It is for anyone maintaining the Foundation's GitHub organization. The Foundatio
 ## Features
 
 - Organization profile: the Foundation's mission, flagship initiatives, how the work fits together, and contact addresses.
-- Default issue templates, each setting an organization issue type (Initiative > Epic > Feature / Task / Bug):
+- Six default issue templates, each setting an organization issue type (Initiative > Epic > Feature / Task / Bug) and filing the issue under the `needs-triage` label:
   - **Bug** and **Work item** (type Task): Markdown templates that open with a "Status at a glance" table, then a plain-English summary, why it matters, what "done" looks like, the plan, risks and technical details last.
   - **Decision needed** (type Task): one question for a person, with the options and their cost, a recommendation, a deadline and a default.
-  - **Feature request**, **Epic** and **Initiative**: issue forms (YAML). Feature requests get the `needs-triage` label.
+  - **Feature request**, **Epic** and **Initiative**: issue forms (YAML).
 - Issue chooser links (`config.yml`) to the website and the contact page, which is also where security issues should be reported privately rather than in a public issue. Blank issues are turned off: start from a template, and use **Work item** for anything that fits nowhere else. GitHub still shows people with write access a "Blank issue" option, labeled "Maintainers only".
 - Default pull request template: an "In plain English" summary first, then what changes, why (`Closes #`), before and after, how it was checked (with pass, fail and skipped counts), risk and how to undo it, what the reviewer should look at, release notes, and technical details last.
 
 ## Tech stack
 
-Markdown, Markdown issue templates and GitHub issue-form YAML only. No code, build or runtime.
+Markdown, Markdown issue templates and GitHub issue-form YAML, plus one small Python script that checks them. No build or runtime.
 
 ## Repository structure
 
@@ -39,6 +39,8 @@ profile/README.md                           the organization profile shown on gi
 .github/ISSUE_TEMPLATE/initiative.yml       Initiative form (type Initiative)
 .github/ISSUE_TEMPLATE/config.yml           blank issues off; contact links
 .github/pull_request_template.md            default pull request template
+.github/workflows/check.yml                 checks the issue forms and templates on every pull request and on main
+scripts/check_issue_templates.py            the check itself; test_check_issue_templates.py proves it catches mistakes
 SECURITY.md                                 organization security policy (the default for every repository)
 README.md                                   this file
 ```
@@ -53,7 +55,7 @@ cd .github
 # edit profile/README.md or a file under .github/, then open a pull request
 ```
 
-There is nothing to install, build or test, and no CI workflow. Preview Markdown in a pull request; to try an issue template, open "New issue" in any rmmf-org repository that has no forms of its own after the change is merged. No environment variables or secrets.
+The "Check issue forms and templates" workflow runs on every pull request, because GitHub silently drops an invalid form from "New issue" in every repository. To run the same check yourself (needs Python 3 and `pip install PyYAML`): `python3 scripts/check_issue_templates.py`. Preview Markdown in a pull request; to try an issue template, open "New issue" in any rmmf-org repository that has no forms of its own after the change is merged. No environment variables or secrets.
 
 ## Deployment
 
@@ -61,7 +63,7 @@ Changes take effect as soon as they reach the default branch `main`: the profile
 
 ## Project management
 
-Organization-wide work is tracked on the Rouben Malian Memorial Foundation · Foundation Website project (visible to organization members).
+Organization-wide work, including this repository's, is tracked on the Portfolio · Rouben Malian Memorial Foundation project (visible to organization members).
 
 - **Hierarchy:** Initiative > Epic > Feature / Task / Bug, using organization issue types and sub-issues. The Initiative and Epic this repository's work sits under are tracked in a private repository; members can find them in the organization's members-only profile.
 - **Issue templates:** Bug, Work item, Decision needed, Feature request, Epic and Initiative, in this repository.
@@ -73,8 +75,8 @@ Organization-wide work is tracked on the Rouben Malian Memorial Foundation · Fo
 
 The organization profile ([profile/README.md](profile/README.md)) lists every product and its repositories. The ones closest to this repository:
 
-- [rmmf-org/roubenmalianmemorial-org](https://github.com/rmmf-org/roubenmalianmemorial-org) — the Foundation's website (www and volunteer.roubenmalianmemorial.org) on Cloudflare Workers.
-- [rmmf-org/roubenmalianmemorial-apex-redirect](https://github.com/rmmf-org/roubenmalianmemorial-apex-redirect) — Worker that redirects the bare roubenmalianmemorial.org domain to www.
+- `rmmf-org/roubenmalianmemorial-org` (private): the Foundation's website, live at [www.roubenmalianmemorial.org](https://www.roubenmalianmemorial.org) and [volunteer.roubenmalianmemorial.org](https://volunteer.roubenmalianmemorial.org), on Cloudflare Workers.
+- `rmmf-org/roubenmalianmemorial-apex-redirect` (private): Worker that redirects the bare roubenmalianmemorial.org domain to www.
 - `rmmf-org/.github-private` (private): the members-only organization profile.
 
 ## Security
