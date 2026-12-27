@@ -25,7 +25,7 @@ It is for anyone maintaining the Foundation's GitHub organization. The Foundatio
 
 ## Tech stack
 
-Markdown, Markdown issue templates and GitHub issue-form YAML only. No code, build or runtime.
+Markdown, Markdown issue templates and GitHub issue-form YAML, plus one small Python script that checks them. No build or runtime.
 
 ## Repository structure
 
@@ -39,6 +39,8 @@ profile/README.md                           the organization profile shown on gi
 .github/ISSUE_TEMPLATE/initiative.yml       Initiative form (type Initiative)
 .github/ISSUE_TEMPLATE/config.yml           blank issues allowed; contact links
 .github/pull_request_template.md            default pull request template
+.github/workflows/check.yml                 checks the issue forms and templates on every pull request and on main
+scripts/check_issue_templates.py            the check itself; test_check_issue_templates.py proves it catches mistakes
 SECURITY.md                                 organization security policy (the default for every repository)
 README.md                                   this file
 ```
@@ -53,7 +55,7 @@ cd .github
 # edit profile/README.md or a file under .github/, then open a pull request
 ```
 
-There is nothing to install, build or test, and no CI workflow. Preview Markdown in a pull request; to try an issue template, open "New issue" in any rmmf-org repository that has no forms of its own after the change is merged. No environment variables or secrets.
+The "Check issue forms and templates" workflow runs on every pull request, because GitHub silently drops an invalid form from "New issue" in every repository. To run the same check yourself (needs Python 3 and `pip install PyYAML`): `python3 scripts/check_issue_templates.py`. Preview Markdown in a pull request; to try an issue template, open "New issue" in any rmmf-org repository that has no forms of its own after the change is merged. No environment variables or secrets.
 
 ## Deployment
 
