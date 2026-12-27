@@ -72,7 +72,7 @@ The Foundation's initiatives are built and run in this organization. Most reposi
 
 - **Issues** use the organization's issue forms: Bug, Feature, Task, Epic and Initiative. Each sets an issue type.
 - **Hierarchy:** Initiative (a portfolio-level outcome over a quarter or more) > Epic (a shippable body of work) > Feature, Task or Bug, linked as sub-issues. Blocking work is recorded as issue dependencies.
-- **Project boards:** every product has a GitHub Project ("Rouben Malian Memorial Foundation · <Product>") with Status (Backlog, Ready, In progress, In review, Done), Priority (P0–P3), Size (XS–XL) and two-week iterations.
+- **Project boards:** most products have a GitHub Project ("Rouben Malian Memorial Foundation · <Product>") with Status (Backlog, Ready, In progress, In review, Done), Priority (P0–P3), Size (XS–XL) and two-week iterations.
 - **Pull requests** follow the pull request template and close their issue with "Closes #n".
 - **Security:** please report vulnerabilities privately to [support@roubenmalianmemorial.org](mailto:support@roubenmalianmemorial.org), not in a public issue. See our [security policy](https://github.com/rmmf-org/.github/blob/main/SECURITY.md).
 
