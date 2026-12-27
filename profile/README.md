@@ -54,7 +54,7 @@ career success**, and **health and family wellness**, across the United States, 
 
 ## What we build
 
-The Foundation's initiatives are built and run in this organization. Most repositories are private; the live sites and apps are public.
+The Foundation's initiatives are built and run in this organization, and its apps are presented together on the [App Studio page](https://www.roubenmalianmemorial.org/app-studio). Most repositories are private; the live sites and apps are public.
 
 | Product | What it is | Live | Repositories |
 |---|---|---|---|
