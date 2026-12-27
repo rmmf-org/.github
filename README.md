@@ -16,10 +16,10 @@ It is for anyone maintaining the Foundation's GitHub organization. The Foundatio
 ## Features
 
 - Organization profile: the Foundation's mission, flagship initiatives, how the work fits together, and contact addresses.
-- Default issue templates, each setting an organization issue type (Initiative > Epic > Feature / Task / Bug):
+- Six default issue templates, each setting an organization issue type (Initiative > Epic > Feature / Task / Bug) and filing the issue under the `needs-triage` label:
   - **Bug** and **Work item** (type Task): Markdown templates that open with a "Status at a glance" table, then a plain-English summary, why it matters, what "done" looks like, the plan, risks and technical details last.
   - **Decision needed** (type Task): one question for a person, with the options and their cost, a recommendation, a deadline and a default.
-  - **Feature request**, **Epic** and **Initiative**: issue forms (YAML). Feature requests get the `needs-triage` label.
+  - **Feature request**, **Epic** and **Initiative**: issue forms (YAML).
 - Issue chooser links (`config.yml`) to the website and the contact page, which is also where security issues should be reported privately rather than in a public issue. Blank issues are allowed.
 - Default pull request template: an "In plain English" summary first, then what changes, why (`Closes #`), before and after, how it was checked (with pass, fail and skipped counts), risk and how to undo it, what the reviewer should look at, release notes, and technical details last.
 
