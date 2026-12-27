@@ -61,7 +61,7 @@ Changes take effect as soon as they reach the default branch `main`: the profile
 
 ## Project management
 
-Organization-wide work is tracked on the Rouben Malian Memorial Foundation · Foundation Website project (visible to organization members).
+Organization-wide work, including this repository's, is tracked on the Portfolio · Rouben Malian Memorial Foundation project (visible to organization members).
 
 - **Hierarchy:** Initiative > Epic > Feature / Task / Bug, using organization issue types and sub-issues. The Initiative and Epic this repository's work sits under are tracked in a private repository; members can find them in the organization's members-only profile.
 - **Issue templates:** Bug, Work item, Decision needed, Feature request, Epic and Initiative, in this repository.
