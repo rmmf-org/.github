@@ -75,8 +75,8 @@ Organization-wide work, including this repository's, is tracked on the Portfolio
 
 The organization profile ([profile/README.md](profile/README.md)) lists every product and its repositories. The ones closest to this repository:
 
-- [rmmf-org/roubenmalianmemorial-org](https://github.com/rmmf-org/roubenmalianmemorial-org) — the Foundation's website (www and volunteer.roubenmalianmemorial.org) on Cloudflare Workers.
-- [rmmf-org/roubenmalianmemorial-apex-redirect](https://github.com/rmmf-org/roubenmalianmemorial-apex-redirect) — Worker that redirects the bare roubenmalianmemorial.org domain to www.
+- `rmmf-org/roubenmalianmemorial-org` (private): the Foundation's website, live at [www.roubenmalianmemorial.org](https://www.roubenmalianmemorial.org) and [volunteer.roubenmalianmemorial.org](https://volunteer.roubenmalianmemorial.org), on Cloudflare Workers.
+- `rmmf-org/roubenmalianmemorial-apex-redirect` (private): Worker that redirects the bare roubenmalianmemorial.org domain to www.
 - `rmmf-org/.github-private` (private): the members-only organization profile.
 
 ## Security
