@@ -41,6 +41,7 @@ profile/README.md                           the organization profile shown on gi
 .github/pull_request_template.md            default pull request template
 .github/workflows/check.yml                 checks the issue forms and templates on every pull request and on main
 scripts/check_issue_templates.py            the check itself; test_check_issue_templates.py proves it catches mistakes
+scripts/check.sh                            runs the check and its tests on any Mac or PC with Python 3
 SECURITY.md                                 organization security policy (the default for every repository)
 README.md                                   this file
 ```
@@ -55,7 +56,7 @@ cd .github
 # edit profile/README.md or a file under .github/, then open a pull request
 ```
 
-The "Check issue forms and templates" workflow runs on every pull request, because GitHub silently drops an invalid form from "New issue" in every repository. To run the same check yourself (needs Python 3 and `pip install PyYAML`): `python3 scripts/check_issue_templates.py`. Preview Markdown in a pull request; to try an issue template, open "New issue" in any rmmf-org repository that has no forms of its own after the change is merged. No environment variables or secrets.
+The "Check issue forms and templates" workflow runs on every pull request, because GitHub silently drops an invalid form from "New issue" in every repository. To run the same check and its tests yourself, with only Python 3 installed: `sh scripts/check.sh` (the first run sets up PyYAML in a private `.venv` folder). Preview Markdown in a pull request; to try an issue template, open "New issue" in any rmmf-org repository that has no forms of its own after the change is merged. No environment variables or secrets.
 
 ## Deployment
 
