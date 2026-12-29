@@ -44,7 +44,7 @@ University, which selects scholars through a joint panel.
 | | | |
 |---|---|---|
 | **Meet the need** | [Roubies](https://www.roubenmalianmemorial.org/roubies) | A week of groceries for Manhattan families in a lean month |
-| **Open access** | [Classroom Without Walls](https://www.roubenmalianmemorial.org/impact) | Fiber-optic connections, 150 laptops and IT mentors for village schools in Armenia's Tavush region |
+| **Open access** | [Classroom Without Walls](https://www.roubenmalianmemorial.org/impact) | A computer lab for the village school in Pokr Vedi, Armenia, given in 2019 |
 | **Guide the path** | [Admit Path](https://www.roubenmalianmemorial.org/admitpath) | Honest, evidence-based advice at every stage of education and work |
 | **Sustain leadership** | [Menzies Alumni Group](https://www.roubenmalianmemorial.org/menzies) | A community that turns individual excellence into lasting public contribution |
 
