@@ -92,10 +92,8 @@ Proprietary — © Rouben Malian Memorial Foundation Inc. All rights reserved.
 
 ## Current work
 
-What Moraph Factory's agents are working on in this repository, refreshed automatically (2026-12-29). Each issue holds the detail.
+What Moraph Factory's agents are working on in this repository, refreshed automatically (2026-12-30). Each issue holds the detail.
 
-**In progress**
-
-- [Land rmmf-org/.github#41: Profile: take out the unproven Tavush schools claim (e3629949)](https://github.com/rmmf-org/.github/issues/42) (in progress)
+Nothing is in progress right now.
 
 <!-- /factory:current-work -->
