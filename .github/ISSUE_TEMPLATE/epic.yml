@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        **Do not report a security weakness here:** email support@roubenmalianmemorial.org, in private. Never paste passwords, keys, tokens or anyone's personal details.
+        **Do not report a security weakness here:** email security@roubenmalianmemorial.org, in private. Never paste passwords, keys, tokens or anyone's personal details.
   - type: markdown
     attributes:
       value: |

@@ -82,7 +82,7 @@ The organization profile ([profile/README.md](profile/README.md)) lists every pr
 
 ## Security
 
-Please do not report a vulnerability in a public issue. Email **support@roubenmalianmemorial.org** with "Security" in the subject line, or use the [contact page](https://www.roubenmalianmemorial.org/contact). The organization security policy, which applies to every repository here, is [SECURITY.md](SECURITY.md): supported versions, how to report, the 5-business-day response target and safe harbor.
+Please do not report a vulnerability in a public issue. Email **security@roubenmalianmemorial.org**. The organization security policy, which applies to every repository here, is [SECURITY.md](SECURITY.md): supported versions, how to report, the 2-business-day response target and safe harbor.
 
 ## License / ownership
 
