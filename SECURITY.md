@@ -12,6 +12,7 @@ Please do not report a vulnerability in a public issue, pull request or discussi
 
 - Email **support@roubenmalianmemorial.org**, the Foundation's general address published on our [contact page](https://www.roubenmalianmemorial.org/contact), with "Security" in the subject line.
 - Or send a message through the [contact page](https://www.roubenmalianmemorial.org/contact).
+- Or, for a repository in [rmmf-org](https://github.com/rmmf-org), use GitHub's private vulnerability reporting: open the repository's **Security** tab and choose **Report a vulnerability**, or [report one here](https://github.com/rmmf-org/.github/security/advisories/new). It opens a draft security advisory that only you and the Foundation's maintainers can see.
 
 Include what you found, where (product, URL, app version or repository), how to reproduce it, and the impact you expect. Please do not include more personal data than you need to show the problem.
 
