@@ -10,15 +10,14 @@ Only the latest release is supported: what is currently in production on the web
 
 Please do not report a vulnerability in a public issue, pull request or discussion. Report it privately:
 
-- Email **support@roubenmalianmemorial.org**, the Foundation's general address published on our [contact page](https://www.roubenmalianmemorial.org/contact), with "Security" in the subject line.
-- Or send a message through the [contact page](https://www.roubenmalianmemorial.org/contact).
+- Email **[security@roubenmalianmemorial.org](mailto:security@roubenmalianmemorial.org)**. Only the Foundation's leadership reads this address.
 - Or, for a repository in [rmmf-org](https://github.com/rmmf-org), use GitHub's private vulnerability reporting: open the repository's **Security** tab and choose **Report a vulnerability**, or [report one here](https://github.com/rmmf-org/.github/security/advisories/new). It opens a draft security advisory that only you and the Foundation's maintainers can see.
 
 Include what you found, where (product, URL, app version or repository), how to reproduce it, and the impact you expect. Please do not include more personal data than you need to show the problem.
 
 ## What to expect
 
-We aim to acknowledge your report within 5 business days. We will keep you informed while we investigate and fix it, tell you when it is resolved, and credit you if you wish.
+We aim to acknowledge your report within 2 business days. We will keep you informed while we investigate and fix it, tell you when it is resolved, and credit you if you wish.
 
 ## Bug bounty
 
