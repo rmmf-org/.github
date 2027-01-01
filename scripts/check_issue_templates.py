@@ -8,6 +8,7 @@ Usage: python scripts/check_issue_templates.py [folder]     exit 0: all valid, 1
 """
 import re
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 
 import yaml
@@ -49,13 +50,29 @@ def check_type(data):
     return []
 
 
+def current_quarter():
+    today = datetime.now(timezone.utc)
+    return today.year, (today.month - 1) // 3 + 1
+
+
+def ended_quarters(options, now=None):
+    """Options such as "2026 Q4" that name a quarter before the current one (UTC): nobody can target those."""
+    now = now or current_quarter()
+    problems = []
+    for option in options:
+        match = re.fullmatch(r"(\d{4}) Q([1-4])", option.strip())
+        if match and (int(match[1]), int(match[2])) < now:
+            problems.append(f"option `{option}` is a quarter that has ended: remove it and add the next one")
+    return problems
+
+
 def check_options(kind, options):
     if not isinstance(options, list) or not options:
         return ["`options` must be a list that is not empty"]
     if kind == "dropdown":
         if not all(is_text(option) for option in options):
             return ["every option must be text (put quotes around words such as Yes, No and numbers)"]
-        return [f"option `{option}` is repeated" for option in repeated(options)]
+        return [f"option `{option}` is repeated" for option in repeated(options)] + ended_quarters(options)
     problems = []
     for option in options:
         if not isinstance(option, dict) or not is_text(option.get("label")):
