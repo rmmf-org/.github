@@ -41,7 +41,7 @@ University, which selects scholars through a joint panel.
 
 ## How the work fits together
 
-| | | |
+| Aim | Initiative | What it does |
 |---|---|---|
 | **Meet the need** | [Roubies](https://www.roubenmalianmemorial.org/roubies) | A week of groceries for Manhattan families in a lean month |
 | **Open access** | [Classroom Without Walls](https://www.roubenmalianmemorial.org/impact) | A computer lab for the village school in Pokr Vedi, Armenia, given in 2019 |
@@ -78,7 +78,7 @@ The Foundation's initiatives are built and run in this organization, and its app
 
 ## Get in touch
 
-| | |
+| For | Contact |
 |---|---|
 | Website | [roubenmalianmemorial.org](https://www.roubenmalianmemorial.org) |
 | General | [support@roubenmalianmemorial.org](mailto:support@roubenmalianmemorial.org) |
