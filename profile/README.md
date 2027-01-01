@@ -83,7 +83,7 @@ The Foundation's initiatives are built and run in this organization, and its app
 | Website | [roubenmalianmemorial.org](https://www.roubenmalianmemorial.org) |
 | General | [support@roubenmalianmemorial.org](mailto:support@roubenmalianmemorial.org) |
 | Donor services | [giving@roubenmalianmemorial.org](mailto:giving@roubenmalianmemorial.org) |
-| Partnerships | [partner@roubenmalianmemorial.org](mailto:partner@roubenmalianmemorial.org) |
+| Partnerships | [partners@roubenmalianmemorial.org](mailto:partners@roubenmalianmemorial.org) |
 | Programs & grants | [programs@roubenmalianmemorial.org](mailto:programs@roubenmalianmemorial.org) |
 | Media | [media@roubenmalianmemorial.org](mailto:media@roubenmalianmemorial.org) |
 | Menzies Alumni Group | [support@rgmenziesharvard.org](mailto:support@rgmenziesharvard.org) |
