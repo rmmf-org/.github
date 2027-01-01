@@ -1,10 +1,11 @@
-name: Check issue forms and templates
+name: Check links, issue forms and templates
 
 on:
   pull_request:
   push:
     branches: [main]
-  # Weekly, so the check fails without a code change once a quarter in the Initiative form has ended.
+  # Mondays 06:17 UTC: a public link that breaks between changes is still noticed, and the check fails without a code
+  # change once a quarter in the Initiative form has ended.
   schedule:
     - cron: "17 6 * * 1"
   workflow_dispatch:
@@ -28,3 +29,41 @@ jobs:
         run: python scripts/check_issue_templates.py
       - name: Check that the checker still refuses known mistakes
         run: python scripts/test_check_issue_templates.py
+
+  # The profile, the security policy and the issue chooser are public: a broken link there would go unnoticed.
+  links:
+    name: Links
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # lychee skips links in HTML comments, where the templates keep their guidance. So every Markdown file is
+      # checked twice: as Markdown, and as a plain-text copy in which comments count too.
+      - name: List the files to check
+        run: |
+          git ls-files '*.md' '*.yml' '*.yaml' > "$RUNNER_TEMP/files.txt"
+          git ls-files '*.md' | while IFS= read -r file; do
+            copy="$RUNNER_TEMP/plain/$file.txt"
+            mkdir -p "$(dirname "$copy")"
+            cp "$file" "$copy"
+            echo "$copy" >> "$RUNNER_TEMP/files.txt"
+          done
+      # Other sites: 429 (too many requests) means the site is there but busy, not that the link is broken, and we have
+      # no way past it. So it passes.
+      - name: Check links outside GitHub
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          args: >-
+            --verbose --no-progress --accept '100..=103,200..=299,429'
+            --exclude '^https?://github\.com/' --files-from "$RUNNER_TEMP/files.txt"
+      # GitHub links: checked with the job's token, which lifts lychee's GitHub rate limit, and retried when GitHub is
+      # busy. A 429 fails here: passing it would let a broken GitHub link through unchecked.
+      - name: Check GitHub links
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          token: ${{ github.token }} # the action passes it to lychee as GITHUB_TOKEN
+          args: >-
+            --verbose --no-progress --max-retries 5 --retry-wait-time 10
+            --include '^https?://github\.com/' --exclude '.*' --files-from "$RUNNER_TEMP/files.txt"
