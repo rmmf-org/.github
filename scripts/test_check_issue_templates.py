@@ -12,6 +12,7 @@ TEMPLATES = Path(__file__).parent.parent / ".github" / "ISSUE_TEMPLATE"
 MISTAKES = [
     ("feature.yml", "type: Feature\n", 'type: Feature\ntitle: ""\n', "`title` is empty"),
     ("initiative.yml", "        - 2027 Q1\n", "        - 2026 Q4\n        - 2027 Q1\n", "`2026 Q4` is a quarter that has ended"),
+    ("initiative.yml", "      label: Target quarter\n", "      label: Target quarter\n      default: 99\n", "`default: 99`"),
     ("feature.yml", "type: Feature\n", "type: Story\n", "issue types"),
     ("feature.yml", "id: proposal", "id: problem", "id `problem` is repeated"),
     ("feature.yml", "name: Feature request\n", "", "`name`"),

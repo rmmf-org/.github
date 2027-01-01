@@ -82,6 +82,14 @@ def check_options(kind, options):
     return problems
 
 
+def check_default(default, options):
+    """A dropdown's `default` is the position of one of its options, counting from 0."""
+    count = len(options) if isinstance(options, list) else 0
+    if isinstance(default, bool) or not isinstance(default, int) or not 0 <= default < count:
+        return [f"`default: {default}` must be a whole number from 0 to {count - 1}, the position of one of the options"]
+    return []
+
+
 def check_field(field):
     if not isinstance(field, dict):
         return ["must be a set of keys (type, id, attributes)"]
@@ -108,6 +116,8 @@ def check_field(field):
     problems += missing_text(attributes, ["value" if kind == "markdown" else "label"])
     if "options" in FIELDS[kind]:
         problems += check_options(kind, attributes.get("options"))
+    if "default" in attributes:
+        problems += check_default(attributes["default"], attributes.get("options"))
 
     validations = field.get("validations", {})
     if not isinstance(validations, dict):
