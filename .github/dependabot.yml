@@ -1,9 +1,16 @@
 # Proposes newer versions of the actions the template check pins by commit (in check.yml), and their security fixes.
-# Dependabot keeps the commit pin and updates the version comment after it.
+# Dependabot keeps the commit pin and updates the version comment after it. The pip entry does the same for the
+# check's PyYAML in scripts/requirements.txt, hashes included.
 version: 2
 updates:
   - package-ecosystem: github-actions
     directory: /
+    schedule:
+      interval: weekly
+    labels:
+      - dependencies
+  - package-ecosystem: pip
+    directory: /scripts
     schedule:
       interval: weekly
     labels:

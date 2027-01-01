@@ -56,7 +56,7 @@ cd .github
 # edit profile/README.md or a file under .github/, then open a pull request
 ```
 
-The "Check links, issue forms and templates" workflow runs on every pull request, because GitHub silently drops an invalid form from "New issue" in every repository. Its Links job checks every link in the Markdown and YAML files, those in HTML comments included, with lychee; it also runs every Monday, because a link can break without a change here. To run the same check and its tests yourself, with only Python 3 installed: `sh scripts/check.sh` (the first run sets up PyYAML in a private `.venv` folder). Preview Markdown in a pull request; to try an issue template, open "New issue" in any rmmf-org repository that has no forms of its own after the change is merged. No environment variables or secrets.
+The "Check links, issue forms and templates" workflow runs on every pull request, because GitHub silently drops an invalid form from "New issue" in every repository. Its Links job checks every link in the Markdown and YAML files, those in HTML comments included, with lychee; it also runs every Monday, because a link can break without a change here. To run the same check and its tests yourself, with only Python 3 installed: `sh scripts/check.sh` (the first run sets up PyYAML, pinned by hash in `scripts/requirements.txt` and kept current by Dependabot, in a private `.venv` folder). Preview Markdown in a pull request; to try an issue template, open "New issue" in any rmmf-org repository that has no forms of its own after the change is merged. No environment variables or secrets.
 
 ## Deployment
 
