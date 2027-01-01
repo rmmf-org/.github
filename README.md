@@ -21,6 +21,7 @@ It is for anyone maintaining the Foundation's GitHub organization. The Foundatio
   - **Decision needed** (type Task): one question for a person, with the options and their cost, a recommendation, a deadline and a default.
   - **Feature request**, **Epic** and **Initiative**: issue forms (YAML).
 - Issue chooser links (`config.yml`) to the security policy (how to report a security issue privately rather than in a public issue), the website and the contact page. Blank issues are turned off: start from a template, and use **Work item** for anything that fits nowhere else. GitHub still shows people with write access a "Blank issue" option, labeled "Maintainers only".
+- Dependabot (`.github/dependabot.yml`) proposes newer versions of the actions the check pins by commit, and their security fixes, in a weekly pull request labeled `dependencies`.
 - Default pull request template: an "In plain English" summary first, then what changes, why (`Closes #`), before and after, how it was checked (with pass, fail and skipped counts), risk and how to undo it, what the reviewer should look at, release notes, and technical details last.
 
 ## Tech stack
@@ -39,11 +40,13 @@ profile/README.md                           the organization profile shown on gi
 .github/ISSUE_TEMPLATE/initiative.yml       Initiative form (type Initiative)
 .github/ISSUE_TEMPLATE/config.yml           blank issues off; contact links
 .github/pull_request_template.md            default pull request template
+.github/dependabot.yml                      weekly pull requests for newer versions of the pinned actions
 .github/workflows/check.yml                 checks the issue forms, templates and links on every pull request, on main and weekly
 scripts/check_issue_templates.py            the check itself; test_check_issue_templates.py proves it catches mistakes
 scripts/check.sh                            runs the check and its tests on any Mac or PC with Python 3
 SECURITY.md                                 organization security policy (the default for every repository)
 README.md                                   this file
+.gitignore                                  keeps the check's .venv and __pycache__ folders out of git
 ```
 
 ## Getting started
