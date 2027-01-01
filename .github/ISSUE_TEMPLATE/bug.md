@@ -7,7 +7,7 @@ labels: [needs-triage]
 ---
 
 <!-- Title: the symptom in plain words ("Customers are charged twice when…"), under about 80 characters. Do not
-report a security weakness here: email support@roubenmalianmemorial.org, in private. Never paste passwords, keys, tokens or anyone's personal details.
+report a security weakness here: email security@roubenmalianmemorial.org, in private. Never paste passwords, keys, tokens or anyone's personal details.
 The standard: Moraph's writing standard for work records, sections 4.2 and 4.5. -->
 
 ## Status at a glance

@@ -2,7 +2,7 @@ blank_issues_enabled: false
 contact_links:
   - name: Report a security issue
     url: https://github.com/rmmf-org/.github/blob/main/SECURITY.md
-    about: Please report it privately, not in a public issue. Email support@roubenmalianmemorial.org with "Security" in the subject line, or follow the security policy.
+    about: Please report it privately, not in a public issue. Email security@roubenmalianmemorial.org, or follow the security policy.
   - name: Rouben Malian Memorial Foundation website
     url: https://www.roubenmalianmemorial.org
     about: Learn about the Foundation and its initiatives.
